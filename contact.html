@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 style="text-align: center">Contact Me</h1>
+    </header>
+    <br />
+    <button class="home-button">
+      <a style="text-decoration: none; color: black" href="index.html">Home</a>
+    </button>
+
+    <form class="contact-form">
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label>Name:</label>
+        <input type="text" required />
+        <br /><br />
+        <label>Email:</label>
+        <input type="email" required />
+        <br /><br />
+        <label>Password:</label>
+        <input type="password" />
+        <br /><br />
+        <label>Phone:</label>
+        <input type="text" pattern="[0-9]{10}" placeholder="10 digit number" />
+        <br /><br />
+        <label>DOB:</label>
+        <input type="date" />
+        <br /><br />
+        <label>Upload File:</label>
+        <input type="file" />
+        <br /><br />
+        <label>Gender:</label>
+        <input type="radio" name="g" /> Male
+        <input type="radio" name="g" /> Female <br /><br />
+        <label>Skills:</label>
+        <input type="checkbox" /> HTML <input type="checkbox" /> CSS
+        <br /><br />
+        <label>City:</label>
+        <input list="cities" />
+        <datalist id="cities">
+          <option value="Delhi"></option>
+          <option value="Mumbai"></option>
+          <option value="Bangalore"></option>
+        </datalist>
+        <br /><br />
+        <label>Message:</label>
+        <textarea style="width: 15vw; height: 70px"></textarea>
+        <br /><br />
+        <button type="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

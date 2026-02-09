@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Student Portfolio Website" />
+    <meta name="keywords" content="HTML, CSS, Portfolio" />
+    <meta name="author" content="Mohan Sai" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <h1 class="logo">MyPortfolio</h1>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <img src="./ben.jpg" class="hero1" alt="Profile" />
+        <h2>Hi, I am a Web Developer</h2>
+        <p>Learning Full Stack Web Development</p>
+      </section>
+
+      <section id="about" class="about">
+        <h1>About Me</h1>
+        <br /><br />
+        <article>
+          <p>I am a student learning HTML, CSS and Web Development.</p>
+        </article>
+      </section>
+
+      <section id="skills" class="skills">
+        <h1>Skills</h1>
+        <br /><br />
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="projects">
+        <h1>Projects</h1>
+        <div class="project-grid">
+          <div class="card">Portfolio</div>
+          <div class="card">College Website</div>
+          <div class="card">Company Website</div>
+        </div>
+      </section>
+
+      <section class="media">
+        <h2>Introduction Video</h2>
+        <video controls width="300">
+          <source src="./v1.mp4" type="video/mp4" />
+        </video>
+        <br /><br /><br />
+        <h2>Audio Intro</h2>
+        <audio controls>
+          <source src="./telugu_ringtone.mp3" type="audio/mp3" />
+        </audio>
+      </section>
+
+      <section class="wikipedia">
+        <h2>Wikipedia</h2>
+        <iframe
+          src="https://www.wikipedia.org/"
+          width="700"
+          height="400"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p style="margin-top: 8vh;">© 2026 My Portfolio</p>
+    </footer>
+  </body>
+</html>
